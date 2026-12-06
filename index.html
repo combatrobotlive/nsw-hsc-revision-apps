@@ -231,6 +231,20 @@
 @media(max-width:760px){.hero h1{font-size:36px}.hero-facts{flex-wrap:nowrap}.hero-facts div{flex:1}.card{grid-template-columns:minmax(0,1fr)}.card .unit-launcher{grid-column:1;grid-row:4}.card-status{grid-column:1;grid-row:3}.card .icon{display:flex;flex-basis:38px;width:38px;height:38px;font-size:9px}.unit-link{min-height:48px;font-size:12px}.directory-labels span:last-child{width:auto}.future-catalogue>summary{padding:14px 12px}.future-catalogue>summary span{font-size:10px}.course-group .section-head h2{font-size:21px}}
 @media(max-width:400px){.hero-facts span{font-size:9px}.hero-facts div{padding:7px 5px}.hero-facts b{font-size:16px}.unit-link{font-size:11px}}
 @media print{.future-catalogue{display:block}.future-catalogue>summary{display:none}.course-group .card{break-inside:avoid}.year-tools,.topic-tools,.reset-filters{display:none}}
+
+/* Compact first-visit guide: placed before the subject directory. */
+.quick-start{max-width:1436px;width:calc(100% - 64px);margin:0 auto 22px;padding:15px 18px;background:#fff9ed;border:2px solid var(--ink);border-left:6px solid var(--orange);display:grid;grid-template-columns:190px minmax(0,1fr);gap:20px;align-items:center}
+.quick-start-head .quick-start-kicker{font-size:10px;letter-spacing:.09em;font-weight:700;color:#7d542c}
+.quick-start-head h2{font-size:18px;font-weight:700;line-height:1.25;margin:4px 0 7px;color:var(--ink)}
+.quick-start-head a{font-size:11px;font-weight:700;color:var(--green);text-underline-offset:3px}
+.quick-start-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;list-style:none;margin:0;padding:0}
+.quick-start-steps li{display:flex;gap:9px;align-items:flex-start;min-width:0;border-left:1px solid #d7c7ad;padding:3px 0 3px 12px}
+.quick-start-number{flex:0 0 27px;width:27px;height:27px;display:grid;place-items:center;background:var(--signal);border:1px solid var(--ink);font-size:13px;font-weight:700;color:var(--ink)}
+.quick-start-steps strong{display:block;font-size:12px;color:var(--ink);line-height:1.35}
+.quick-start-steps small{display:block;margin-top:3px;color:var(--muted);font-size:11px;line-height:1.4}
+@media(max-width:760px){.quick-start{width:calc(100% - 36px);grid-template-columns:1fr;gap:10px;margin-bottom:16px;padding:12px}.quick-start-head{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:4px 12px}.quick-start-head h2{font-size:15px;margin:0 auto 0 0}.quick-start-steps{gap:5px}.quick-start-steps li{gap:6px;padding-left:6px}.quick-start-number{flex-basis:22px;width:22px;height:22px;font-size:11px}.quick-start-steps strong{font-size:11px}.quick-start-steps small{font-size:10px}}
+@media(max-width:440px){.quick-start-steps li{flex-direction:column;gap:4px}.quick-start-steps small{display:none}.quick-start-head .quick-start-kicker{font-size:9px}.quick-start-head a{font-size:10px}}
+@media(max-width:370px){.quick-start{width:calc(100% - 28px)}}
 </style>
 </head>
 <body>
@@ -244,6 +258,15 @@
 <h1 id="welcomeTitle">Find your HSC course.</h1>
 <p>All 44 courses in this directory now have free revision apps. Explore 127 original Year 11, Year 12 and HSC-style practice resources, designed to complement classroom learning.</p>
 </div><div class="hero-facts" aria-label="Collection overview"><div><b id="availableCourseTotal">44</b><span>courses available</span></div><div><b id="availableAppTotal">127</b><span>apps available</span></div><div><b>Free</b><span>no account needed</span></div></div></section>
+
+<section class="quick-start" id="quick-start" aria-labelledby="quickStartTitle">
+  <div class="quick-start-head"><span class="quick-start-kicker">START HERE</span><h2 id="quickStartTitle">Three easy steps</h2><a href="#subjects">Go to course search →</a></div>
+  <ol class="quick-start-steps">
+    <li><span class="quick-start-number" aria-hidden="true">1</span><span><strong>Find your course</strong><small>Search or browse all 44 courses.</small></span></li>
+    <li><span class="quick-start-number" aria-hidden="true">2</span><span><strong>Choose your level</strong><small>Year 11, Year 12 or HSC exam.</small></span></li>
+    <li><span class="quick-start-number" aria-hidden="true">3</span><span><strong>Practise and review</strong><small>Answer questions and check solutions.</small></span></li>
+  </ol>
+</section>
 <section class="backup-restore" id="restorePanel" aria-labelledby="restoreTitle" hidden><h2 id="restoreTitle">Restore a browser progress backup</h2>
 <p>Select a backup saved from this hub. GitHub Pages repositories share browser storage when hosted on the same domain, so a full-site backup may also include progress from the Queensland collection. This backup covers <strong>localStorage only</strong>, not IndexedDB or another website origin.</p>
 <label for="backupFile">Backup file (.json)</label><input id="backupFile" type="file" accept=".json,application/json">
@@ -325,7 +348,7 @@
 <p class="empty-state" id="emptyState" hidden>No courses match those filters. Try another search or clear the filters.</p>
 <noscript><p class="notice-strip">Subject links work without JavaScript. Search, favourites, recent apps and backup need JavaScript enabled.</p></noscript>
 <p class="site-caption">Directory scope: 44 NSW general-education courses with 127 published revision and HSC-style practice apps. Languages, VET and Life Skills are outside this collection. These are independent study resources, not official NESA examination papers.</p></section>
-<section class="info-section" id="guide" aria-labelledby="guideTitle"><div class="eyebrow">START HERE</div><h2 id="guideTitle">How to use the NSW apps</h2><p>Choose how you want to practise, then check your answers and revise what needs work.</p>
+<section class="info-section" id="guide" aria-labelledby="guideTitle"><div class="eyebrow">MORE HELP</div><h2 id="guideTitle">How to use the NSW apps</h2><p>Choose how you want to practise, then check your answers and revise what needs work.</p>
 <div class="guide-grid"><div class="guide-card"><h3>1. Choose the correct course</h3><p>Find your course using search or the learning-area filters. Choose Year 11, Year 12 or HSC practice where applicable, and check the syllabus and cohort shown within the app.</p></div>
 <div class="guide-card"><h3>2. Practise original questions</h3><p>Simple and Complex Practice draw on original question families, calculations and stimulus material. These are revision aids, not replacements for teaching.</p></div>
 <div class="guide-card"><h3>3. Try the HSC simulator</h3><p>Open the HSC practice simulator for your course where available. Use its exam review and Teacher Tools to guide your next revision session; assessment formats vary by subject.</p></div></div>
